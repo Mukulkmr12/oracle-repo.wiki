@@ -1,0 +1,1 @@
+Concept of Patching ,Opatch, OPatch, lsinventory,version
