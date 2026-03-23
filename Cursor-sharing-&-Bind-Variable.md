@@ -1,0 +1,1 @@
+Cursor sharing & Bind Variable
