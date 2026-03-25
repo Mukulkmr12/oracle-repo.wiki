@@ -1,16 +1,36 @@
-Assignment
-<img width="511" height="388" alt="image" src="https://github.com/user-attachments/assets/8f625499-3aee-4c58-88a9-43d077690325" />
+
 
 
 **### PARAMETER & PASSWORDFILE:**
-* Create pfile from spfile to location '/home/oracle/init<sid.ora>'
-* Create password file with sys password as oracle1
-* Create parameterfile in different location /u01 & start the DB to up and running condition.
-* How to check all parameters associated with database?
-* How to change specific parameters with Scope=both/spfile/memory?
-* How to check which parameter files required DB bounce for the changes to get reflected?
-* How to check which parameter files which can be change dynamically ?
-* How to check which parameter files cannot be changed?
+* ## Create pfile from spfile to location '/home/oracle/init<sid.ora>'
+<img width="668" height="92" alt="image" src="https://github.com/user-attachments/assets/6859545f-7546-480d-8d20-7f2b6e3f181b" />
+TO verify this we can type below command 
+
+## * ## Create password file with sys password as oracle1
+<img width="571" height="62" alt="image" src="https://github.com/user-attachments/assets/d7997830-0ba0-4c66-b56a-24bae6ac0d83" />
+To Verify this 
+<img width="683" height="264" alt="image" src="https://github.com/user-attachments/assets/0bb38d2c-a6a3-470b-b28c-afdbe19c9f07" />
+
+
+## * Create parameterfile in different location /u01 & start the DB to up and running condition.
+<img width="481" height="60" alt="image" src="https://github.com/user-attachments/assets/abc802d4-9370-4435-a65c-1da0cd902a07" />
+
+## * How to check all parameters associated with database?
+We can use below command to check all parameter associated with oracle.
+<img width="517" height="291" alt="image" src="https://github.com/user-attachments/assets/a65081e4-30f0-45f6-b9fa-5416eed9a5b9" />
+
+## * How to change specific parameters with Scope=both/spfile/memory?
+For scope = spfile. data will reflect only when db will get srestarted or bounce. 
+lets try to chnage the process value.
+
+<img width="819" height="460" alt="process1" src="https://github.com/user-attachments/assets/e091c05e-660f-4d65-8d9e-896f7ffee341" />
+Now try to change the process limit in spfile 
+<img width="476" height="91" alt="image" src="https://github.com/user-attachments/assets/6f649c35-5865-49c8-acc5-1c9e890b1b87" />
+here value got reset to 350 but it will reflect only when we check this value after restart database.
+
+## * How to check which parameter files required DB bounce for the changes to get reflected?
+## * How to check which parameter files which can be change dynamically ?
+## * How to check which parameter files cannot be changed?
 
 **### PROCESS & SESSION:**
 * How to check total/active/inactive session?
